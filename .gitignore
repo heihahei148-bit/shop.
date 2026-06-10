@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.docker.example
+
+# Logs
+*.log
+uvicorn.out.log
+uvicorn.err.log
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local uploaded files
+backend/static/uploads/*
+!backend/static/uploads/.gitkeep
+
+# IDE / editor
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# APifox / local exports
+*.apifox.json
